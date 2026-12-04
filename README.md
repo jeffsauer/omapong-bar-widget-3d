@@ -29,7 +29,7 @@ omarchy plugin add https://github.com/jeffsauer/omapong-bar-widget-3d --enable
 ## Remove
 
 ```bash
-omarchy plugin remove io.github.jeffsauer.omapong-3d
+omarchy plugin remove io.github.jeffsauer.omapong-bar-widget-3d
 ```
 
 ## Playing
