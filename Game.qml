@@ -567,17 +567,19 @@ Item {
     }
 
     function paintLogo(ctx) {
-      // The OMAPONG wordmark painted on the floor of the court, in the
+      // The OMAPONG3D wordmark painted on the floor of the court, in the
       // 2D-grid pixel style of the original — every cell is a small quad
       // projected onto the floor, so the word reads as painted on the track.
-      var word = "OMAPONG"
+      var word = "OMAPONG3D"
       var font = {
         O: ["01110", "10001", "10001", "10001", "01110"],
         M: ["10001", "11011", "10101", "10101", "10001"],
         A: ["01110", "10001", "11111", "10001", "10001"],
         P: ["11110", "10001", "11110", "10000", "10000"],
         N: ["10001", "11001", "10101", "10011", "10001"],
-        G: ["01110", "10000", "10011", "10001", "01110"]
+        G: ["01110", "10000", "10011", "10001", "01110"],
+        "3": ["01110", "00001", "01110", "00001", "01110"],
+        D: ["11110", "10001", "10001", "10001", "11110"]
       }
 
       // Place the word as a band across the court, on the floor near the
@@ -586,9 +588,9 @@ Item {
       var zLogo0 = 130
       var zLogo1 = 250
       var band = zLogo1 - zLogo0
-      var cell = Math.min(20, Math.floor((game.courtWidth * 0.80) / 41))
 
       var totalCols = word.length * 5 + (word.length - 1)
+      var cell = Math.min(20, Math.floor((game.courtWidth * 0.80) / totalCols))
       var grid = []
       var col = 0
       for (var i = 0; i < word.length; i = i + 1) {
