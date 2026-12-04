@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.jeffsauer.omapong-3d",
+  "name": "Omapong 3D",
+  "version": "1.0.0",
+  "author": "Jeff Sauer",
+  "license": "MIT",
+  "description": "A 3D Pong-style game as an Omarchy bar widget. Click the mark in the bar to open the game; a click outside dismisses it mid-round, resumable where it left off.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Omapong 3D",
+    "description": "Open the Omapong 3D game.",
+    "category": "Games",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

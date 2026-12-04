@@ -1,0 +1,6 @@
+1. use /home/jsauer/Data/Development/omapong-3D for working and Development
+2. use https://github.com/jeffsauer/omapong-bar-widget as a reference for game rules, gameplay, game logic, scalable difficulty, etc.
+3. use #2 as a reference, implement the pong game as a 3D game, where playfield is along the Z axis, the user is playing toward the front and the computer is playing in the back
+4. implement as an omarchy plugin, using QML for use in quickshell on omarchy linux as a drop down game from the quickshell bar
+5. the primary purpose of this game is to convert the original omapong gameplay into a 3D pong game
+
