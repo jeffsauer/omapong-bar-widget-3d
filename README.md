@@ -21,7 +21,7 @@ the current Omarchy theme the moment it changes; nothing to re-theme.
 ## Install
 
 ```bash
-omarchy plugin add <this-repo-url> --enable
+omarchy plugin add https://github.com/jeffsauer/omapong-bar-widget-3d --enable
 ```
 
 ## Remove
