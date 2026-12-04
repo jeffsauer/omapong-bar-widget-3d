@@ -611,12 +611,15 @@ Item {
       var zBase = zLogo0 + (band - wordWorldHeight) / 2
 
       // Paint each lit cell as a quad on the floor, graded bright-to-dark
-      // top to bottom like the 2D logo.
+      // top to bottom like the 2D logo. The glyph rows run bottom-to-top
+      // with depth: row 4 (the bottom of the letter) sits nearer the player
+      // at the bottom of the screen, row 0 (the top) toward the horizon, so
+      // the word reads upright to the player behind the paddle.
       for (var k = 0; k < grid.length; k = k + 1) {
         var cellW = cell
         var cellH = cell
         var xw = wordLat0 + grid[k].c * cellW
-        var zw = zBase + grid[k].r * cellH
+        var zw = zBase + (4 - grid[k].r) * cellH
 
         var s = game.scaleZ(zw)
         var hi = 0.88
