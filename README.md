@@ -1,5 +1,7 @@
 # Omapong 3D
 
+![Preview Image](https://github.com/jeffsauer/omapong-bar-widget-3d/blob/main/preview.png)
+
 A Pong-style game with the court rotated ninety degrees: the ball travels
 front-to-back down a pseudo-3D playfield instead of left-to-right, and the
 two paddles sweep the lateral axis. The user defends the FRONT of the court
